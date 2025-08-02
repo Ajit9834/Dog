@@ -1,0 +1,341 @@
+body {
+            font-family: Arial, sans-serif;
+            color: #fff; /* Makes all text white by default */
+            margin: 0;
+            padding: 0;
+         }
+
+        .search-container {
+            display: flex;
+            align-items: center;
+            
+            border-radius:3px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            padding: 10px 20px;
+            margin-right: 100px;
+        }
+
+        .search-container input[type="text"] {
+            border:1px solid #f7b024;
+            outline:2px solid #e38f2e;
+            font-size: 16px;
+            padding: 10px;
+            width: 250px;
+            
+           
+            
+        }
+        .search-container input[type="text"]:focus {
+            border-color: #24f732;
+            outline-color: #24f732;
+        }
+        .search-container button {
+            border: 2px solid #f7c924;
+            background-color: rgb(238, 233, 233);
+            color: rgb(228, 153, 39);
+            padding: 10px 20px;
+            margin-right: 10px;
+            border-radius:3px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+       
+        .search-container button:hover {
+            background-color: #f1a62d;
+        }
+     .nav-link {
+        font-size: 18px;
+        font-weight: 500;
+        margin-left: 40px;
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+     }
+     #bannertext {
+        font-size: 24px;
+        font-weight: bold;
+        color: #f7b024;
+        margin-left: 20px;
+        padding: 90px;
+        text-align: center;
+        background-color: #e16cdc;
+     }
+        .btn {
+        background-color: #22a6da;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px;
+            
+        }
+        .btn2 {
+      background-color: #f7b024;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+     
+     #banner-button1:hover,
+        #banner-button2:hover {
+            background-color: #e38f2e;
+        }
+        .banner {
+            padding: 40px 0;
+            text-align: center;
+            background-color: #f8f9fa;
+
+        }
+        h1 {
+            font-size: 76px;
+            color: #edeaea;
+            margin-bottom: 20px;
+        }
+          #banner-img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        background-color: rgb(223, 176, 46);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        margin-top: 20px;
+     }
+
+        .footer {
+            background-color: #f7b024;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .footer p {
+            margin: 0;
+        }
+
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        #search-button {
+            background-color: #f7b024;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        .navbar-toggler {
+  border-color: white;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+#services-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: rgb(40, 147, 186);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+    padding: 20px;
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+}
+#services-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2bafe7;
+  margin-left: 20px;
+  padding: 90px;
+  text-align: center;
+
+
+
+}
+#services{
+    padding: 40px 0;
+    text-align: center;
+    background-color: #71aeeb;
+
+
+}
+li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+#about a {
+    padding: 40px 0;
+    text-align: center;
+    color: #f8f9fa;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+#links a {
+    padding: 40px 0;
+    text-align: center;
+    color: #f8f9fa;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+
+#about-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: rgb(223, 176, 46);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+    padding: 20px;
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+
+}
+
+
+input[type="text"] {
+            border: 1px solid #f7b024;
+            outline: 2px solid #e38f2e;
+            font-size: 16px;
+            padding: 10px;
+            width: 250px;
+        }
+
+        input[type="text"]:focus {
+            border-color: #24f732;
+            outline-color: #24f732;
+        }
+
+        button {
+            border: 2px solid #f7c924;
+            background-color: white;
+            color: rgb(228, 153, 39);
+            padding: 10px 20px;
+            margin-right: 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #footer {
+            background-color: #4b4a48;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* Responsive Navbar and Search Bar */
+@media (max-width: 991.98px) {
+  .search-container {
+    margin: 10px 0 0 0;
+    width: 100%;
+    justify-content: center;
+    box-shadow: none;
+    padding: 10px 0;
+  }
+  .navbar-nav {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .nav-link {
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+}
+
+/* Make navbar brand and toggler align nicely on mobile */
+@media (max-width: 575.98px) {
+  .navbar-brand img {
+    height: 32px !important;
+  }
+  .search-container input[type="text"] {
+    width: 150px;
+    font-size: 14px;
+    padding: 8px;
+  }
+  .search-container button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 36px;
+  }
+  #bannertext {
+    padding: 30px 10px;
+    font-size: 18px;
+  }
+}
+
+/* Hamburger icon color for dark backgrounds */
+.navbar-toggler {
+  border-color: white;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Animated responsive background */
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(120deg, #e38f2e, #22a6da, #f7b024, #cf9e32, #f1a62d, #24f732);
+  background-size: 200% 200%;
+  animation: bgMove 10s ease-in-out infinite, bgScale 8s ease-in-out infinite;
+  transition: background 1s;
+  will-change: background, transform;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes bgScale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+h1, h2, h3, h4, h5, h6, p, a, li, label, .navbar, .nav-link, .card, .card-title, .card-text {
+  color: #fff !important; /* Ensures all major text elements are white */
+}
+
+/* For cards and sections with light backgrounds, override to dark text for readability */
+.card,
+[style*="background-color: #cdc6b8"],
+[style*="background-color: #efddb7"],
+[style*="background-color: #f8f9fa"],
+[style*="background-color: #fff"] {
+  color: #222 !important;
+}
